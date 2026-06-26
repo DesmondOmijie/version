@@ -1,0 +1,42 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body{
+	background: #1e293b;
+	color: whitesmoke;
+}
+
+h1{
+	text-align: center;
+	padding: 1rem;
+}
+
+h2{
+	text-align: center;
+	color: #f97316;
+}
+
+ol{
+	margin-left: 5rem;
+	margin: 3rem;
+	place-self: center;
+}
+
+a{
+	padding: 0.5rem;
+	margin:3 rem;
+	color: whitesmoke;
+	text-decoration:none;
+	border: 0.01rem whitesmoke solid;
+	border-radius: 2rem;
+	transition: 0.4s ease-in;
+}
+
+a:hover{
+	color: #f97316;
+	border:0.1rem #f97316 solid;
+}
+
